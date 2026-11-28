@@ -15,7 +15,7 @@ Route::post('/register',[AuthController::class,'register']);
 
 Route::post('/login',[AuthController::class,'login']);
 
-Route::get('/cars',[AuthController::class,'index']);
+Route::get('/cars',[CarController::class,'index']);
 
 Route::get('/cars/{car}',[CarController::class,'show']);
 
